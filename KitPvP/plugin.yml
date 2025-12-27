@@ -1,0 +1,13 @@
+main: me.EthanBilbrey.KitPvP.Main
+name: KitPvP
+version: 1.0
+api-version: 1.17
+author: Ethan Bilbrey
+description: Kit pvp
+commands:
+   kitpvp:
+      usage: /kitpvp
+      description: used to access kitpvp functions
+   kit:
+      usage: /kit
+      description: open menu to select kits
